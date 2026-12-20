@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://firstsure31-collab.github.io/t-book/sitemap.xml
