@@ -1,0 +1,9 @@
+{
+  "name": "T.BOOK",
+  "short_name": "T.BOOK",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f5f4f0",
+  "theme_color": "#635bdb",
+  "description": "A social space to share moments and find your people."
+}
